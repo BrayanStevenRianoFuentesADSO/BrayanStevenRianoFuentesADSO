@@ -3,19 +3,29 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7b00,50:ff3c00,100:ff0000&height=150&section=header&animation=fadeIn"/>
 </p>
 
-<h1 align="center">
-<br>
-  <b>Hola, soy Brayan Steven Riaño Fuentes 💻 <br>
-  Estudiante de desarrollo de software 🚀</b> <br>
-  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aWdveG44dnRscWVmMGYxZmlvOWZjcnQ3ZXgwNXdraWY0cWhmN2kzdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ChQHp3LJMnubI8MVOk/giphy.gif" width="10%"> 
-  
+<!-- 👇 TITULO + GIF EN HORIZONTAL -->
+<table align="center">
+<tr>
+
+<td align="center" style="padding-right: 20px;">
+
+<h1>
+  <b>Hola, soy Brayan Steven Riaño Fuentes 💻</b><br>
+  <i>Estudiante de desarrollo de software 🚀</i>
 </h1>
+
+</td>
+
+<td align="center" style="padding-left: 20px;">
+  <img src="https://media.tenor.com/N5Qde1BkJ-AAAAAM/mor%C3%B8-indie-game.gif" width="100">
+</td>
+
+</tr>
+</table>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&color=FF6A00&center=true&vCenter=true&width=600&height=100&lines=Holaaaaa+👋,+soy+Brayan;+Desarrollador+en+formación;+Construyendo+proyectos+en+Python🚀;🧠+Aprendiendo+algo+nuevo+cada+día;🎮+Amante+del+gaming+y+aprender;Convirtiendo+ideas+en+código">
 </p>
-
-
 
 <br>
 
@@ -25,6 +35,7 @@
   <img src="https://img.shields.io/badge/Especialidad-Desarrollo%20de%20Software-ff3c00?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Estado-En%20formación-ff0000?style=for-the-badge"/>
 </p>
+
 <p align="center">
 💻 Estudiante de desarrollo de software <br>  
 🚀 Enfocado en Python y desarrollo <br>
